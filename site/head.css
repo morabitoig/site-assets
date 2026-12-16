@@ -1,0 +1,237 @@
+
+:root{
+  --ease-out-cubic: cubic-bezier(.33,1,.68,1);
+  --speed-short: 600ms;
+}
+body{ font-variant: lining-nums; -webkit-font-smoothing: antialiased; }
+h1,h2,h3,h4,h5,h6,
+.display-1,.heading-1,.heading-2,.heading-3,.heading-4,.heading-5,.heading-6{
+  font-feature-settings: "case";
+  text-box: cap alphabetic;
+}
+
+/* HTML heading tags: Calluna 300, desktop scale (tablet and below uses mobile scale) */
+h1,h2,h3,h4,h5,h6{
+  margin-top: 0; margin-bottom: 0;
+  font-family: var(--font--heading), serif;
+  font-weight: 300;
+  color: var(--_theme---theme--text-title);
+}
+h1{ font-size: 72px; line-height: 1.08; letter-spacing: 0; }
+h2{ font-size: 56px; line-height: 1.07; letter-spacing: -1.12px; }
+h3{ font-size: 44px; line-height: 1.14; letter-spacing: -0.88px; }
+h4{ font-size: 36px; line-height: 1.11; letter-spacing: -0.72px; }
+h5{ font-size: 26px; line-height: 1.15; letter-spacing: -0.52px; }
+h6{ font-size: 20px; line-height: 1.20; letter-spacing: -0.40px; }
+@media screen and (max-width: 991px){
+  h1{ font-size: 36px; line-height: 1.08; letter-spacing: 0; }
+  h2{ font-size: 32px; line-height: 1.13; letter-spacing: -0.64px; }
+  h3{ font-size: 24px; line-height: 1.17; letter-spacing: -0.48px; }
+  h4{ font-size: 22px; line-height: 1.09; letter-spacing: 0; }
+  h5{ font-size: 18px; line-height: 1.22; letter-spacing: -0.36px; }
+  h6{ font-size: 16px; line-height: 1.25; letter-spacing: 0; }
+}
+
+/* Rich text (.text-rich-text) */
+.text-rich-text p{
+  margin-top: 0; margin-bottom: 32px;
+  font-family: var(--font--body), sans-serif;
+  font-size: 18px; line-height: 1.33;
+  color: var(--color--graphite--100);
+}
+.text-rich-text h2, .text-rich-text h3, .text-rich-text h4{ margin-top: 0; margin-bottom: 32px; }
+.text-rich-text strong{ font-weight: 600; }
+.text-rich-text ul, .text-rich-text ol{
+  margin-top: 0; margin-bottom: 32px; padding-left: 52px;
+  font-size: 16px; line-height: 24px;
+  color: var(--color--graphite--100);
+}
+.text-rich-text li{ margin-bottom: 8px; }
+.text-rich-text li ul, .text-rich-text li ol{ margin-top: 8px; margin-bottom: 0; padding-left: 24px; }
+.text-rich-text blockquote{
+  margin: 0 0 28px 0; padding: 0; border: 0;
+}
+.text-rich-text blockquote p{
+  margin-bottom: 0;
+  font-family: var(--font--heading), serif;
+  font-size: 44px; line-height: 1.14; font-weight: 300; letter-spacing: -0.88px;
+  color: var(--color--blue--100);
+}
+.text-rich-text figure{ margin: 0 0 32px 0; }
+.text-rich-text img{ display: block; max-width: 100%; }
+.text-rich-text table{ width: 100%; margin-bottom: 32px; border-collapse: collapse; }
+.text-rich-text th{
+  padding: 12px 12px 12px 16px; text-align: left;
+  background-color: var(--color--stone--40);
+  border-bottom: 2px solid var(--color--blue--100);
+  font-family: var(--font--heading), serif;
+  font-size: 20px; line-height: 24px; font-weight: 300;
+  color: var(--color--blue--100);
+}
+.text-rich-text td{
+  padding: 12px 12px 12px 16px;
+  border: 1px solid var(--color--stone--100);
+  font-family: var(--font--body), sans-serif;
+  font-size: 16px; line-height: 1.25;
+  color: var(--color--graphite--100);
+}
+@media screen and (max-width: 991px){
+  .text-rich-text p{ font-size: 16px; line-height: 1.25; margin-bottom: 24px; }
+  .text-rich-text h2, .text-rich-text h3, .text-rich-text h4{ margin-bottom: 24px; }
+  .text-rich-text ul, .text-rich-text ol{ padding-left: 28px; margin-bottom: 24px; }
+  .text-rich-text blockquote p{ font-size: 24px; line-height: 1.17; letter-spacing: -0.48px; }
+}
+
+/* Animated underline for text links and text buttons */
+.text-style-link, .button-text, .text-rich-text a{
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0 1px;
+  transition: background-size var(--speed-short) var(--ease-out-cubic);
+}
+.text-style-link:hover, .text-style-link:focus-visible,
+.button-text:hover, .button-text:focus-visible,
+.text-rich-text a:hover, .text-rich-text a:focus-visible{
+  background-size: 100% 1px;
+}
+.text-rich-text a{ color: var(--color--blue--100); }
+
+/* Button arrow reveal */
+.button-primary .button-icon-end,
+.button-secondary .button-icon-end{
+  opacity: 0;
+  transform: translateX(-13px);
+  transition: opacity var(--speed-short) var(--ease-out-cubic),
+              transform var(--speed-short) var(--ease-out-cubic);
+}
+.button-primary:hover .button-icon-end, .button-primary:focus-visible .button-icon-end,
+.button-secondary:hover .button-icon-end, .button-secondary:focus-visible .button-icon-end{
+  opacity: 1; transform: none;
+}
+
+/* Focus ring */
+.button-primary:focus-visible, .button-secondary:focus-visible{
+  outline: 2px solid currentColor; outline-offset: 4px;
+}
+
+/* Disabled button states */
+.button-primary[disabled], .button-primary.is-disabled{
+  background-color: #949291; border-color: #949291; color: #DBDBDA; pointer-events: none;
+}
+.button-secondary[disabled], .button-secondary.is-disabled,
+.button-text[disabled], .button-text.is-disabled{
+  color: #949291; border-color: #949291; pointer-events: none;
+}
+
+/* Line clamp for card excerpts */
+.text-style-2lines{ -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.text-style-3lines{ -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+
+/* Typography polish: balanced headings, no one-word last lines, readable line length */
+h1,h2,h3,h4,h5,h6,.heading-1,.heading-2,.heading-3,.heading-4,.heading-5,.heading-6,.promo-card_title,.accordion_title{text-wrap:balance}
+p,li,blockquote{text-wrap:pretty}
+.text-rich-text p,.text-rich-text li,.rich-text-intro p,.text-block_body .paragraph-large,.text-block_component .paragraph-large,.text-block_component.is-prose p,.sust-list li,.lg-wysiwyg p,.lg-wysiwyg li,.dtl-body p,.dtl-body li{max-width:72ch}
+.text-align-center.paragraph-large{margin-left:auto;margin-right:auto}
+.text-rich-text h2,.text-rich-text h3,.text-rich-text h4{font-family:var(--font--heading),serif;font-weight:300}
+.text-rich-text h2{font-size:36px;line-height:1.11;letter-spacing:-.72px;margin-top:56px;margin-bottom:20px}
+.text-rich-text h3{font-size:26px;line-height:1.15;letter-spacing:-.52px;margin-top:40px;margin-bottom:16px}
+.text-rich-text > :first-child{margin-top:0}
+@media screen and (max-width:991px){
+  .text-rich-text h2{font-size:24px;line-height:1.17;letter-spacing:-.48px;margin-top:40px;margin-bottom:16px}
+  .text-rich-text h3{font-size:20px;line-height:1.2;margin-top:32px;margin-bottom:12px}
+}
+/* Matching image heights in side-by-side focus cards */
+.card-focus .image-wrapper{aspect-ratio:3/2;overflow:hidden}
+.card-focus .image-wrapper img{width:100%;height:100%;object-fit:cover}
+
+/* Subheads inside intro rich text */
+.rich-text-intro h3,.rich-text-intro h4{font-family:var(--font--heading),serif;font-weight:300;color:var(--color--blue--100);font-size:26px;line-height:1.15;letter-spacing:-.52px;margin:32px 0 12px}
+.rich-text-intro > :first-child{margin-top:0}
+.rich-text-intro p:empty{display:none}
+@media screen and (max-width:991px){.rich-text-intro h3,.rich-text-intro h4{font-size:20px;line-height:1.2}}
+/* Market lists on Where we work */
+.markets-list{list-style:none;padding-left:0}
+.markets-list li{border-top:1px solid var(--color--stone--100);padding:20px 0;margin:0}
+.markets-list a{font-family:var(--font--heading),serif;font-weight:300;font-size:26px;line-height:1.15;letter-spacing:-.52px;color:var(--color--blue--100);text-decoration:none}
+.markets-list a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+section:has(.markets-list){padding-bottom:120px}
+@media screen and (max-width:991px){.markets-list a{font-size:20px}section:has(.markets-list){padding-bottom:72px}}
+
+/* Phone layout on subpages: one left edge, no stray offsets. Home and section landing pages keep their centered intros. */
+@media screen and (max-width:767px){
+.subpage-hero_image-wrap{margin-left:0!important;width:100%!important;max-width:100%!important}
+.subpage-hero_image{width:100%}
+.landing-hero_dba{display:none!important}
+main:has(.subpage-hero_grid) .text-align-center:not(.display-1):not(.text-align-center-mobile){text-align:left}
+main:has(.subpage-hero_grid) .flex-vertical.center-align{align-items:flex-start}
+main:has(.subpage-hero_grid) .flex-vertical.center-align .home-tag-title{align-items:flex-start;text-align:left}
+h1,.heading-1{text-wrap:pretty}
+main:has(.subpage-hero_grid) .text-block_component.is-band-intro{margin-bottom:0}
+.elective_component{padding-top:0}
+.breadcrumb_component:has(> .w-variant-936c9604-4983-6af5-8f4a-401f03f10d1c) > .breadcrumb_link._02:not(:nth-last-child(3)){display:none}
+.section_learn-more.is-am{padding-top:48px}
+.dtl-hero_meta{grid-template-columns:1fr}
+.dtl-hero_meta-col:empty{display:none}
+.sust-split_col,.sust-split_col .promo-card_links{padding-right:0}
+.learn-more_title br{display:none}
+.sust-split_col .promo-card_link .button-text{display:flex;width:100%;justify-content:space-between;column-gap:16px}
+}
+
+/* Cookie banner steps aside while the mobile menu is open, so it never covers menu links */
+html:has(.navbar_component.is-menu-open) #mig-cc{display:none!important}
+
+/* Header monogram: lighter gold bar while the header sits on the dark hero */
+.navbar_component.is-transparent .navbar_logo-link .brand-logo_bar{fill:#C4A777}
+
+/* Sub page refinements: readable body text, heading rhythm, list spacing */
+.page-main:has(.subpage-hero_grid) .paragraph-medium,.page-main:has(.subpage-hero_grid) .promo-block_body p,.page-main:has(.subpage-hero_grid) .fa-list li{line-height:1.5}
+.page-main:has(.subpage-hero_grid) .fa-list li{margin-bottom:8px}
+.page-main:has(.subpage-hero_grid) .fa-content_col>.heading-3{margin-bottom:20px}
+.page-main:has(.subpage-hero_grid) .services-list_title{margin-bottom:48px}
+@media screen and (max-width:991px){.page-main:has(.subpage-hero_grid) .services-list_title{margin-bottom:28px}}
+.text-rich-text.is-stack>a{color:var(--color--blue--100);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+@media screen and (min-width:992px){.learn-more_title{font-size:32px;line-height:1.13;letter-spacing:-.64px}}
+@media screen and (max-width:991px){.elective_panels{margin-top:24px}}
+@media screen and (max-width:767px){.fa-timeline{row-gap:32px}}
+/* Contact form consents: one square style, one left edge */
+.form_radio,.form_sms{padding-left:0!important;align-items:flex-start;gap:10px}
+.form_radio-icon,.form_sms .form_sms-box{-webkit-appearance:none;appearance:none;flex:none;width:18px;height:18px;margin:3px 0 0!important;border:1px solid #13263F!important;border-radius:2px!important;background:#fff center/12px no-repeat;cursor:pointer}
+.form_radio-icon:checked,.form_sms .form_sms-box:checked{background-color:#13263F;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6.2 4.8 9 10 3' fill='none' stroke='%23fff' stroke-width='1.6'/%3E%3C/svg%3E")}
+.form_radio-icon:focus-visible,.form_sms .form_sms-box:focus-visible{outline:2px solid #13263F;outline-offset:2px}
+.form_field-wrapper:has(.form_sms){margin-top:20px}
+/* Elective tabs: underline follows each line of a two-line label; tighter heading-to-tabs gap */
+.elective_tab-item .elective_tab{line-height:1.45}
+.elective_tab-list .elective_tab-item{align-items:flex-start}
+.elective_tab-item .elective_tab-icon{margin-top:2px}
+.elective_tab .elective_tab-label{display:inline;text-box:normal;line-height:1.45;padding-bottom:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.elective_tabs .elective_tab-list{row-gap:28px}
+.promo-band_stack:has(>.elective_component){row-gap:56px}
+.promo-band_stack>:has(+.elective_component){margin-bottom:0}
+/* Footer legal block: links on top, fine print below, fair housing mark anchored right */
+.footer_bottom-text .footer_eho-text{color:rgb(142,164,193);font-size:12px;line-height:18px}
+@media screen and (min-width:768px){
+.footer_bottom-text{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"copy links logo" "fh fh logo" "disc disc logo";column-gap:40px;row-gap:10px;align-items:center}
+.footer_copyright{grid-area:copy}
+.footer_legal-list{grid-area:links}
+.footer_bottom-text .footer_eho{display:contents}
+.footer_bottom-text .footer_eho-icon{grid-area:logo;height:64px;width:auto;justify-self:end;align-self:center}
+.footer_bottom-text .footer_eho-text{grid-area:fh;margin:14px 0 0;max-width:none}
+.footer_bottom-text .footer_disclaimer{grid-area:disc;margin:0}
+}
+@media screen and (max-width:767px){
+.footer_bottom-text .footer_eho{align-items:flex-start;margin-top:8px}
+.footer_bottom-text .footer_eho-icon{height:48px}
+}
+
+/* Space above the footer: the last section on every page (skipping an empty news section) gets 120px on laptop and 72px on tablet and phone. Navy bands keep their own padding. Band and newsroom endings drop their inner trailing space so the visible gap is the same on every page. */
+.page-main > section:not(:has(~ section:not(.section_home-news))):not(.is-blue){padding-bottom:120px!important}
+@media screen and (max-width:991px){.page-main > section:not(:has(~ section:not(.section_home-news))):not(.is-blue){padding-bottom:72px!important}}
+.page-main > section:not(:has(~ section:not(.section_home-news))):not(.is-blue):is(.section_band,.section_people) > .padding-global,.page-main > section:not(:has(~ section:not(.section_home-news))):not(.is-blue):is(.section_band,.section_people) > .padding-global > .container-large,.page-main > section:not(:has(~ section:not(.section_home-news))):not(.is-blue):is(.section_band,.section_people) > .padding-global > .container-large > :last-child,.page-main > section:not(:has(~ section:not(.section_home-news))):not(.is-blue):is(.section_band,.section_people) > .padding-global > .container-large > :last-child > :last-child,.page-main > section:not(:has(~ section:not(.section_home-news))):not(.is-blue) .ut-contact_form,.page-main > section:not(:has(~ section:not(.section_home-news))):not(.is-blue) .w-dyn-empty{padding-bottom:0!important;margin-bottom:0!important}
+.page-main > section:not(:has(~ section:not(.section_home-news))):not(.is-blue):is(.section_band,.section_people) .container-large > * > :last-child,.page-main > section:not(:has(~ section:not(.section_home-news))):not(.is-blue):is(.section_band,.section_people) .container-large > * > :last-child > :last-child,.page-main > section:not(:has(~ section:not(.section_home-news))):not(.is-blue):is(.section_band,.section_people) .container-large > * > :last-child > :last-child > :last-child{margin-bottom:0!important}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce){
+  *, *::before, *::after{ transition: none !important; animation: none !important; }
+}

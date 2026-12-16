@@ -1,0 +1,1 @@
+/* MIG UI v3 scope */(function(){var p=location.pathname;if(!/^\/(newsroom|news)(\/|$)/.test(p)&&!/news-and-insights/.test(p))document.documentElement.classList.add('mig-ui')})();

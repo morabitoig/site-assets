@@ -1,0 +1,20 @@
+
+/* News article template: rich-text tag styles (live .wysiwyg). Classes cannot target tags inside CMS rich text. */
+.dtl-body p,.dtl-body li,.dtl-disclaimer p,.dtl-author_name,.dtl-author_role{text-box:cap alphabetic}
+.dtl-body > :last-child,.dtl-disclaimer > :last-child{margin-bottom:0}
+.dtl-disclaimer p{font-size:16px;line-height:20px}
+.dtl-body-cta{margin-top:48px;padding:24px 32px;background-color:var(--color--blue--100);text-align:center}
+.dtl-body .dtl-body-cta h3{margin-bottom:32px;color:#fff}
+.dtl-body .dtl-body-cta p{margin:0;font-size:16px;line-height:20px;color:#fff}
+.dtl-body .dtl-body-cta a{color:#fff;background-size:100% 1px}
+.dtl-share_button.is-copied{background-color:var(--color--graphite--20)}
+/* Updated date row shows only when the CMS updated-date is set */
+[data-dtl-updated]:has(.w-dyn-bind-empty){display:none}
+/* Long articles: the scroll-reveal needs 15% of a block on screen, which a tall body never reaches, so keep the body and side columns visible */
+.js-reveal .dtl-content[data-reveal],.js-reveal .dtl-aside[data-reveal],.js-reveal .dtl-aside-right[data-reveal]{opacity:1;transform:none}
+@media screen and (max-width:991px){
+  .dtl-body p{margin-bottom:28px}
+  .dtl-body-cta{margin-top:4px;padding:20px}
+  .dtl-body .dtl-body-cta h3{margin-bottom:28px}
+  [data-dtl-crumb] .breadcrumb_link._02:not([data-crumb-last]){display:none!important}
+}
