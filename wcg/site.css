@@ -1751,5 +1751,21 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .cf-slot .vendor-form_h3{font-size:20px;line-height:1.25;color:var(--hd);margin:8px 0 6px}
 .cf-slot .vendor-form_lead{color:var(--mu);margin:0 0 16px;font-size:15px;line-height:1.6}
 .cf-slot .vendor-form_req{color:var(--cy)}
-.vf-lay{max-width:880px}
 @media(max-width:600px){.cf-slot .contact-form_form{grid-template-columns:minmax(0,1fr)}}
+
+.vf-sec .vf-lay{display:block}
+.vf-sec .vf-main{max-width:880px;margin:0 auto}
+.contact-form_captcha:has(.g-recaptcha-invalid-key),.contact-form_captcha:has(.g-recaptcha-disabled){display:none}
+
+/* Newsroom: CMS list kept from the old build */
+.section_featured-insight{display:none}
+.section-team{padding:clamp(32px,4vw,56px) max(5vw,16px) clamp(48px,6vw,88px)}
+.section-team .team_wrapper{max-width:1240px;margin:0 auto}
+.section-team .team_card-name{font-size:17px;line-height:1.35;font-weight:600;color:var(--hd)}
+.section-team .team_card-title{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyd,#0587b0);font-weight:600}
+.section-team .team_card:hover .team_card-name{color:var(--cyd,#0587b0)}
+
+/* Article template */
+.section-article .article_title{text-transform:none;font-size:clamp(30px,3.4vw,44px);line-height:1.12;letter-spacing:-.02em;font-weight:600;color:var(--hd)}
+.section-article .article_body h2{text-transform:none;letter-spacing:-.01em;color:var(--hd)}
+.section-hero-inner .projects-hero_heading{text-transform:none}

@@ -2,6 +2,7 @@ if(window.__wcgInit){throw new Error('wcg: site.js loaded twice');}window.__wcgI
 /* Webflow bridge: Webflow drops the hidden attribute, so markup carries data-hidden instead; links stand in for buttons */
 document.querySelectorAll('[data-hidden]').forEach(e=>{e.hidden=true;e.removeAttribute('data-hidden')});
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href="#"]');if(a)e.preventDefault()});
+[['.team_search-input','Search news'],['.projects_search-input','Search projects']].forEach(([q,t])=>document.querySelectorAll(q).forEach(i=>{i.placeholder=t;i.setAttribute('aria-label',t)}));
 {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
