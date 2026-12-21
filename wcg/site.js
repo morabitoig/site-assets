@@ -241,3 +241,8 @@ document.addEventListener('click', e => {
   a.innerHTML = b.innerHTML; const t = a.querySelector('.em-txt'); if (t) t.textContent = addr; else a.append(' ' + addr);
   b.replaceWith(a); a.focus();
 });
+/* icon email links: open mail without the address in page code */
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-em-u]'); if (!b) return; e.preventDefault();
+  const r = s => s.split('').reverse().join(''); location.href = 'mailto:' + r(b.dataset.emU) + '@' + r(b.dataset.emD);
+});

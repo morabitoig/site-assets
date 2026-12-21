@@ -1899,3 +1899,9 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .teamdetail_aside-bg{display:none}
 .section-teamdetail-hero *{background-color:transparent}
 .section-standard-text:has([data-ql]){padding-top:8px}
+.section-teamdetail-hero .teamdetail_aside-bar{display:none}
+.section-teamdetail-hero .teamdetail_details,.section-teamdetail-hero .teamdetail_aside-content{padding:0}
+.section-teamdetail-hero .teamdetail_connect{margin-top:28px;display:flex;gap:10px}
+.section-teamdetail-hero a.teamdetail_icon{display:grid;place-items:center;width:44px;height:44px;background-color:var(--teal);color:#fff;border-radius:0}
+.section-teamdetail-hero a.teamdetail_icon:hover{background-color:var(--hd)}
+.section-teamdetail-hero a.teamdetail_icon svg{width:20px;height:20px}
