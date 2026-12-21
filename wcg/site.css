@@ -1826,3 +1826,4 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .section-team .team_dropdown,.section-team [fs-list-element=clear],.section-team .w-pagination-wrapper,.section-team [class*=pagination]{display:none}
 .section-team .nr-more{display:flex;margin:48px auto 0}
 .section-team .nr-none{margin:24px 0 0;color:var(--mu)}
+.nd-rule{display:none}
