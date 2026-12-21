@@ -1916,3 +1916,4 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .main-wrapper>.section-standard-text:has([data-ql]){margin-top:0;padding-top:40px}
 .section-standard-text:has([data-ql]) .standard-text_wrapper{max-width:1200px}
 .main-wrapper .search-result-wrapper{display:block}
+.search-result-items>div{padding:22px 0;border-bottom:1px solid var(--line)}.search-result-items>div:first-child{padding-top:0}
