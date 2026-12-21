@@ -1858,3 +1858,41 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .section-news .news_heading strong::after{display:none}
 .section-news .news_heading strong::before{content:"\00a0"}
 .section-news .news_slide{padding-right:24px}
+
+/* Quick Links (CMS accordion kept, restyled) */
+.section-standard-text:has([data-ql]){padding:clamp(28px,4vw,48px) max(5vw,16px) clamp(56px,7vw,96px)}
+.section-standard-text:has([data-ql]) .standard-text_wrapper{max-width:1280px;margin:0 auto;padding:0}
+.main-wrapper .standard-text_wrapper .w-dyn-list{margin-top:0}
+.main-wrapper [data-ql="item"]{border-top:1px solid var(--line)}
+.main-wrapper [data-ql="item"]:last-child{border-bottom:1px solid var(--line)}
+.main-wrapper [data-ql="cat"]{font-size:12px;letter-spacing:.12em;color:var(--cyd)}
+.main-wrapper [data-ql="title"]{font-size:20px;font-weight:600;letter-spacing:-.01em;color:var(--hd)}
+.main-wrapper [data-ql="sum"]{color:var(--mu);opacity:1;font-size:15px}
+.main-wrapper [data-ql="icon"]{border-radius:0;border-color:var(--line);width:40px;height:40px}
+.main-wrapper [data-ql="icon"]::before,.main-wrapper [data-ql="icon"]::after{background:var(--hd)}
+.main-wrapper [data-ql="item"].is-open [data-ql="icon"]{background:var(--teal);border-color:var(--teal)}
+.main-wrapper [data-ql="content"]{color:var(--tx);font-size:16px}
+.main-wrapper [data-ql="content"] a{color:var(--cyd)}
+.main-wrapper [data-ql="dl"],.main-wrapper [data-ql="lnk"]{border-radius:0;padding:14px 20px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;border-color:var(--teal);color:var(--teal)}
+.main-wrapper [data-ql="dl"]{background:var(--teal);color:#fff}
+.main-wrapper [data-ql="dl"]:hover,.main-wrapper [data-ql="lnk"]:hover{background:var(--hd);border-color:var(--hd);color:#fff}
+
+/* Team member profile (CMS template) */
+.section-teamdetail-hero{position:relative;background:#f3f5f6;border-bottom:1px solid #b9bdc1;padding:clamp(40px,5vw,72px) max(5vw,16px);min-height:0;height:auto}
+.section-teamdetail-hero>div{max-width:1280px;margin:0 auto;height:auto;min-height:0;display:flex;align-items:center;gap:32px;background:none;padding:0}
+.section-teamdetail-hero img.w-dyn-bind-empty,.section-teamdetail-hero [class*=avatar]:has(img.w-dyn-bind-empty){display:none}
+.section-teamdetail-hero .teamdetail_name{margin:0 0 12px;font-size:clamp(36px,4.3vw,58px);line-height:1.06;letter-spacing:-.028em;font-weight:600;text-transform:none;color:var(--hd)}
+.section-teamdetail-hero .teamdetail_meta{display:inline-block;margin-right:18px;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--cyd)}
+.section-projects-breadcrumb{display:none}
+.team-body-section{padding:clamp(40px,5vw,72px) max(5vw,16px)}
+.team-body-section .page-padding{max-width:760px;margin:0 auto;padding:0}
+.team-body-section p{font-size:18px;line-height:1.75;color:var(--tx);margin:0 0 22px}
+
+/* Search results page */
+.main-wrapper>section:has(.search-result-wrapper){padding:clamp(32px,4vw,56px) 0 clamp(56px,7vw,96px)}
+.search-result-wrapper{max-width:880px}
+.search-result-wrapper .w-dyn-items>*,.search-result-wrapper [class*=result-item]{padding:22px 0;border-bottom:1px solid var(--line)}
+.search-result-wrapper a{display:inline-block;font-size:20px;font-weight:600;line-height:1.3;color:var(--hd);text-decoration:none;margin-bottom:6px}
+.search-result-wrapper a:hover{color:var(--cyd)}
+.search-result-wrapper div{font-size:13px;color:var(--cyd)}
+.search-result-wrapper p{font-size:16px;line-height:1.6;color:var(--tx);margin:6px 0 0}
