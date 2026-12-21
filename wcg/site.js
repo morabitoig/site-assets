@@ -109,6 +109,29 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
   document.querySelectorAll('[data-copylink]').forEach(b => b.addEventListener('click', () => { const ok = () => { b.classList.add('done'); b.setAttribute('aria-label', 'Link copied'); }; try { navigator.clipboard.writeText(location.href).then(ok, () => b.setAttribute('aria-label', 'Copy failed')); } catch (e) { b.setAttribute('aria-label', 'Copy failed'); } }));
 }
 {
+  /* Newsroom CMS list: text search and "show more" (the old list plugin never paginated) */
+  const grid = document.querySelector('.section-team .team_grid');
+  if (grid) {
+    const items = [...grid.children];
+    const step = 12; let shown = step;
+    const input = document.querySelector('.section-team .team_search-input');
+    const form = input && input.closest('form');
+    if (form) form.addEventListener('submit', e => e.preventDefault());
+    const more = document.createElement('button'); more.type = 'button'; more.className = 'btn arr nr-more'; more.textContent = 'Show more news';
+    grid.after(more);
+    const none = document.createElement('p'); none.className = 'nr-none'; none.textContent = 'No articles match that search.'; none.hidden = true; grid.after(none);
+    const apply = () => {
+      const q = (input && input.value || '').trim().toLowerCase();
+      let n = 0, match = 0;
+      items.forEach(it => { const ok = !q || it.textContent.toLowerCase().includes(q); if (ok) match++; const vis = ok && n < shown; if (ok) n++; it.style.display = vis ? '' : 'none'; });
+      more.hidden = match <= shown; none.hidden = match > 0;
+    };
+    more.addEventListener('click', () => { shown += step; apply(); });
+    if (input) input.addEventListener('input', () => { shown = step; apply(); });
+    apply();
+  }
+}
+{
   /* CMS article template: build the table of contents and share links */
   const nav = document.querySelector('.ae-tocnav');
   if (nav) {

@@ -1822,3 +1822,7 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .section-related .related_card:hover .related_card-title{color:var(--cyd)}
 @media(max-width:860px){.section-related .w-dyn-items{grid-template-columns:minmax(0,1fr)}}
 .hdr>.w-embed{display:none}
+.section-team .team_wrapper{padding-left:0;padding-right:0}
+.section-team .team_dropdown,.section-team [fs-list-element=clear],.section-team .w-pagination-wrapper,.section-team [class*=pagination]{display:none}
+.section-team .nr-more{display:flex;margin:48px auto 0}
+.section-team .nr-none{margin:24px 0 0;color:var(--mu)}
