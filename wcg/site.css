@@ -1905,3 +1905,7 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .section-teamdetail-hero a.teamdetail_icon{display:grid;place-items:center;width:44px;height:44px;background-color:var(--teal);color:#fff;border-radius:0}
 .section-teamdetail-hero a.teamdetail_icon:hover{background-color:var(--hd)}
 .section-teamdetail-hero a.teamdetail_icon svg{width:20px;height:20px}
+.section-teamdetail-hero .container-large,.section-teamdetail-hero .teamdetail_details,.section-teamdetail-hero .teamdetail_aside,.section-teamdetail-hero .teamdetail_aside-content{margin:0;padding:0;width:100%;max-width:none;min-height:0;height:auto}
+.section-teamdetail-hero{padding-left:0;padding-right:0}
+.section-teamdetail-hero>div{max-width:none;padding:0 max(5vw,16px)}
+.section-teamdetail-hero .container-large{max-width:1240px;margin:0 auto}
