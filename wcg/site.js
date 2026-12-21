@@ -130,7 +130,7 @@
     dlg.innerHTML = '<div class="srch-in"><div class="srch-bar"><label for="srch-q" class="vh">Search</label><input id="srch-q" type="search" placeholder="Search services, markets, projects, and news" autocomplete="off"><button type="button" class="srch-x" aria-label="Close search">Close</button></div><p class="srch-hint">Try "data center", "preconstruction", or "housing".</p><ul class="srch-r" id="srch-r" aria-live="polite"></ul></div>';
     document.body.appendChild(dlg);
     let idx = null; const q = dlg.querySelector('#srch-q'), res = dlg.querySelector('#srch-r'), hint = dlg.querySelector('.srch-hint');
-    const load = () => idx ? Promise.resolve(idx) : fetch('assets/search.json').then(r => r.json()).then(j => (idx = j)).catch(() => (idx = []));
+    const load = () => idx ? Promise.resolve(idx) : fetch('https://cdn.jsdelivr.net/gh/morabitoig/site-assets@main/wcg/search.json').then(r => r.json()).then(j => (idx = j)).catch(() => (idx = []));
     const run = () => { const v = q.value.trim().toLowerCase(); if (!v) { res.innerHTML = ''; hint.hidden = false; return; } hint.hidden = true;
       const words = v.split(/\s+/); const hits = (idx || []).map(p => { const hay = (p.t + ' ' + p.d + ' ' + p.k).toLowerCase(); let sc = 0; for (const w of words) { if (!hay.includes(w)) return null; sc += p.t.toLowerCase().includes(w) ? 3 : 1; } return [sc, p]; }).filter(Boolean).sort((a, b) => b[0] - a[0]).slice(0, 8);
       res.innerHTML = hits.length ? hits.map(([, p]) => `<li><a href="${esc(p.u)}"${/^https?:/.test(p.u) ? ' target="_blank" rel="noopener"' : ''}><span>${esc(p.k)}</span><b>${esc(p.t)}</b>${p.d ? `<em>${esc(p.d)}</em>` : ''}</a></li>`).join('') : '<li class="srch-none">No results. Try another word.</li>'; };
