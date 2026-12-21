@@ -1,3 +1,6 @@
+/* Webflow bridge: Webflow drops the hidden attribute, so markup carries data-hidden instead; links stand in for buttons */
+document.querySelectorAll('[data-hidden]').forEach(e=>{e.hidden=true;e.removeAttribute('data-hidden')});
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href="#"]');if(a)e.preventDefault()});
 {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 

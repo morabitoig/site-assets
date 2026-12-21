@@ -1,6 +1,8 @@
 /* Webflow base reset: return tag styles to browser defaults so the design below renders as built */
 h1,h2,h3,h4,h5,h6,p,ul,ol,li,blockquote,figure,figcaption,label,a,strong,b,em,img{all:revert}
 html{height:auto}body{min-height:0}
+.w-button{display:revert;padding:0;background:none;color:inherit;line-height:inherit;border:0;border-radius:0}
+[data-hidden]{display:none}
 /* Westside Construction Group, site concept. Teal leads, cyan as small accent, gray from the logo. */
 :root{color-scheme:light;--teal:#022e3c;--teal2:#011e28;--cy:#06afe3;--cyd:#0378a0;--gr:#54555a;--hd:#1f262d;--tx:#3d434b;--mu:#5d646c;--line:#e2e5e8;--soft:#f4f6f7;--w:1280px;--gut:40px}
 *{box-sizing:border-box;min-width:0}
