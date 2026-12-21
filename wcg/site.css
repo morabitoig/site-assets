@@ -1853,3 +1853,8 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .section-news .news_content::before,.section-news .news_content::after{display:none}
 .section-news .news_title{margin:0;font-size:18px;line-height:1.35;font-weight:600;letter-spacing:-.01em;text-transform:none;color:var(--hd)}
 .section-news .news_card:hover .news_title{color:var(--cyd)}
+.section-team .blog_card-figure{border:0}
+.section-news .news_heading strong{border:0;padding:0;background:none;box-shadow:none;text-decoration:none}
+.section-news .news_heading strong::after{display:none}
+.section-news .news_heading strong::before{content:"\00a0"}
+.section-news .news_slide{padding-right:24px}
