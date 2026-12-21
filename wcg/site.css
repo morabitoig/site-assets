@@ -1909,3 +1909,6 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .section-teamdetail-hero{padding-left:0;padding-right:0}
 .section-teamdetail-hero>div{max-width:none;padding:0 max(5vw,16px)}
 .section-teamdetail-hero .container-large{max-width:1240px;margin:0 auto}
+.section-teamdetail-hero .container-large{max-width:1200px}
+.team-body-section .page-padding{max-width:1200px}
+.team-body-section p{max-width:760px}
