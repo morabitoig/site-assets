@@ -1922,3 +1922,9 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .seal::after{box-sizing:border-box}
 .seal span{width:min-content;line-height:1.35;letter-spacing:.12em;margin-right:-.12em}
 @media(max-width:760px){.seal{width:140px;height:140px}.seal::after{inset:10px}.seal b{font-size:46px}.seal span{font-size:10px}}
+/* Safety program page */
+.sf-req{border-top:1px solid var(--line);padding-top:clamp(56px,7vw,96px);scroll-margin-top:90px}
+.sf-req .shead{margin-bottom:0}
+.sf-req .shead p{margin:12px 0 0}
+.hx img.bg[src*="_gear"]{object-position:50% 12%}
+.sf-req .lg-rail .ax-toc nav a{font-size:14.5px}
