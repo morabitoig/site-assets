@@ -1,4 +1,4 @@
-if(window.__wcgInit){throw new Error('wcg: site.js loaded twice');}window.__wcgInit=1;
+if(window.__wcgInit){throw new Error('wcg: site.js loaded twice');}window.__wcgInit=1;document.documentElement.classList.add('wcg-js');
 /* Webflow bridge: Webflow drops the hidden attribute, so markup carries data-hidden instead; links stand in for buttons */
 document.querySelectorAll('[data-hidden]').forEach(e=>{e.hidden=true;e.removeAttribute('data-hidden')});
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href="#"]');if(a)e.preventDefault()});

@@ -1521,8 +1521,8 @@ h2.nd-th{font-size:clamp(28px,3vw,40px);margin:10px 0 40px;aspect-ratio:auto}
 .totop[hidden]{display:none!important}
 .totop svg{width:20px;height:20px}
 .totop:hover{border-color:var(--teal)}
-.rv{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
-.rv.in{opacity:1;transform:none}
+.wcg-js .rv{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+.wcg-js .rv.in{opacity:1;transform:none}
 .ct-extra[hidden]{display:none!important}
 .ct-two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .ct-two label{display:block;font-size:14px;font-weight:600;color:var(--hd);margin-bottom:6px}
