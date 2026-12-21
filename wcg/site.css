@@ -1724,3 +1724,32 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .hdr.scrolled .hbtn{min-height:42px;padding-top:12px;padding-bottom:12px}
 }
 @media(prefers-reduced-motion:reduce){.hin,.brand img,.hbtn{transition:none}}
+
+/* Projects listing: CMS list kept from the old build, restyled; filters hidden while the list is empty */
+.section-projects{padding:0 max(5vw,16px) clamp(48px,6vw,88px)}
+.projects_wrapper{max-width:1240px;margin:0 auto}
+.projects_wrapper:has(>.w-dyn-list>.w-dyn-empty)>.w-form{display:none}
+.section-projects:has(.projects_wrapper>.w-dyn-list>.w-dyn-empty) [class*=pagination]{display:none}
+.projects_wrapper>.w-dyn-list>.w-dyn-empty{background:#fff;border:1px solid var(--line);border-top:3px solid var(--cy);padding:28px 32px;text-align:left;font-size:17px;line-height:1.6;color:var(--hd)}
+.sm-body .smx{padding-left:0}
+.sm-body .smx li{padding-left:0;margin-bottom:0}
+
+/* Webflow forms (Contact, Become a vendor) placed inside the new layout */
+.cf-slot{margin-top:28px}
+.cf-slot .contact-form_card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--cy);padding:clamp(20px,3vw,36px)}
+.cf-slot .contact-form_form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 20px}
+.cf-slot .contact-form_field-wrap{margin:0}
+.cf-slot .contact-form_form>.contact-form_field-wrap:first-child,.cf-slot .contact-form_form>.contact-form_field-wrap:has(textarea),.cf-slot .contact-form_captcha,.cf-slot .contact-form_footer{grid-column:1/-1}
+.cf-slot label,.cf-slot .contact-form_label,.cf-slot .vendor-form_label{display:block;font-size:14px;font-weight:600;line-height:1.4;color:var(--hd);margin:0 0 6px}
+.cf-slot .contact-form_field{display:block;width:100%;min-height:48px;margin:0;padding:12px 14px;border:1px solid var(--line);border-radius:0;background-color:#fff;font:inherit;font-size:16px;color:var(--hd);box-shadow:none}
+.cf-slot .contact-form_field:focus{outline:2px solid var(--cy);outline-offset:0;border-color:var(--cy)}
+.cf-slot textarea.contact-form_field{min-height:150px;resize:vertical}
+.cf-slot input[type=submit],.cf-slot .contact-form_submit{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:16px 28px;background:var(--teal);color:#fff;border:0;border-radius:0;font:600 13px/1 inherit;font-family:inherit;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.cf-slot input[type=submit]:hover{background:var(--hd)}
+.cf-slot .w-form-done,.cf-slot .w-form-fail{padding:18px 20px;margin-top:16px;border:1px solid var(--line);background:#fff;color:var(--hd);text-align:left}
+.cf-slot .vendor-form_section{margin:0 0 28px}
+.cf-slot .vendor-form_h3{font-size:20px;line-height:1.25;color:var(--hd);margin:8px 0 6px}
+.cf-slot .vendor-form_lead{color:var(--mu);margin:0 0 16px;font-size:15px;line-height:1.6}
+.cf-slot .vendor-form_req{color:var(--cy)}
+.vf-lay{max-width:880px}
+@media(max-width:600px){.cf-slot .contact-form_form{grid-template-columns:minmax(0,1fr)}}
