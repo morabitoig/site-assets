@@ -1917,3 +1917,8 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .section-standard-text:has([data-ql]) .standard-text_wrapper{max-width:1200px}
 .main-wrapper .search-result-wrapper{display:block}
 .search-result-items>div{padding:22px 0;border-bottom:1px solid var(--line)}.search-result-items>div:first-child{padding-top:0}
+/* safety seal: keep label inside the ring */
+.seal{flex:none;box-sizing:border-box;aspect-ratio:1;text-align:center;gap:4px}
+.seal::after{box-sizing:border-box}
+.seal span{width:min-content;line-height:1.35;letter-spacing:.12em;margin-right:-.12em}
+@media(max-width:760px){.seal{width:140px;height:140px}.seal::after{inset:10px}.seal b{font-size:46px}.seal span{font-size:10px}}
