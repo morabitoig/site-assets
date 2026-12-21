@@ -109,6 +109,25 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
   document.querySelectorAll('[data-copylink]').forEach(b => b.addEventListener('click', () => { const ok = () => { b.classList.add('done'); b.setAttribute('aria-label', 'Link copied'); }; try { navigator.clipboard.writeText(location.href).then(ok, () => b.setAttribute('aria-label', 'Copy failed')); } catch (e) { b.setAttribute('aria-label', 'Copy failed'); } }));
 }
 {
+  /* CMS article template: build the table of contents and share links */
+  const nav = document.querySelector('.ae-tocnav');
+  if (nav) {
+    const hs = [...document.querySelectorAll('.ae-body h2')];
+    const used = new Set();
+    hs.forEach(h => {
+      let id = h.id || h.textContent.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48) || 'section';
+      while (used.has(id)) id += '-x';
+      used.add(id); h.id = id;
+      const a = document.createElement('a'); a.href = '#' + id; a.textContent = h.textContent; nav.appendChild(a);
+    });
+    if (!hs.length) { const t = nav.closest('.ae-toc'); if (t) t.hidden = true; }
+  }
+  const u = encodeURIComponent(location.href.split('#')[0]);
+  const t = encodeURIComponent((document.querySelector('.af-hc h1') || document.querySelector('h1') || {}).textContent || document.title);
+  const map = { li: 'https://www.linkedin.com/sharing/share-offsite/?url=' + u, x: 'https://x.com/intent/post?url=' + u + '&text=' + t, mail: 'mailto:?subject=' + t + '&body=' + u };
+  document.querySelectorAll('[data-share]').forEach(a => { if (map[a.dataset.share]) a.href = map[a.dataset.share]; });
+}
+{
   const tr = document.getElementById('aetrack');
   if (tr) document.querySelectorAll('.ae-ar').forEach(b => b.addEventListener('click', () => { const c = tr.querySelector('.ae-card'); const step = c ? c.getBoundingClientRect().width + 24 : 300; tr.scrollBy({ left: step * Number(b.dataset.dir), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }));
   if (tr) tr.addEventListener('keydown', ev => { if (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft') { ev.preventDefault(); tr.scrollBy({ left: (ev.key === 'ArrowRight' ? 1 : -1) * 320, behavior: 'smooth' }); } });
