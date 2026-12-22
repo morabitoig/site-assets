@@ -1928,3 +1928,13 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .sf-req .shead p{margin:12px 0 0}
 .hx img.bg[src*="_gear"]{object-position:50% 12%}
 .sf-req .lg-rail .ax-toc nav a{font-size:14.5px}
+
+/* Home help card: filled out */
+.hm-sgrid .hm-help .sct{justify-content:flex-start;padding:68px 32px 32px}
+.hm-help .lnk{margin-top:auto}
+.hm-send{border-top:1px solid rgba(255,255,255,.16);padding-top:14px;margin-bottom:12px}
+.hm-send ul{list-style:none;margin:0;padding:0}
+.hm-send li{position:relative;padding-left:20px;margin:0 0 7px;font-size:15px;line-height:1.45;color:rgba(255,255,255,.88)}
+.hm-send li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--cy)}
+.hm-help .sct p{margin-bottom:16px}
+@media(max-width:1200px) and (min-width:861px){.hm-help h3{font-size:22px}.hm-sgrid .hm-help .sct{padding-top:64px}}
