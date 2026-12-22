@@ -1938,3 +1938,13 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .hm-send li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--cy)}
 .hm-help .sct p{margin-bottom:16px}
 @media(max-width:1200px) and (min-width:861px){.hm-help h3{font-size:22px}.hm-sgrid .hm-help .sct{padding-top:64px}}
+/* Contact: side box spans the form card, top and bottom aligned */
+@media(min-width:1041px){
+.sv-intro.ct-a{row-gap:0;grid-template-rows:auto auto auto auto;align-content:start}
+.ct-a>div:first-child{display:contents}
+.ct-a>div:first-child>*{grid-column:1}
+.ct-a .cf-slot{grid-row:4}
+.ct-a>.ct-side{grid-column:2;grid-row:4;align-self:stretch;position:static;display:flex;flex-direction:column;margin-top:28px}
+.ct-a>.ct-side .ct-more{margin-top:auto;padding-top:28px}
+}
+@media(min-width:1041px){.ct-a .contact-form_card{margin-bottom:0}}
