@@ -1988,3 +1988,11 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 /* wide dark areas use the deeper blue; buttons keep --teal */
 .cta,.safety,.facts.teal,.fbar{background:var(--teal2)}
 .hm-help{background:var(--teal2);border-color:var(--teal2)}
+/* home hero: quiet version */
+.hero{padding:clamp(40px,4.6vw,72px) 0 clamp(56px,6vw,88px)}
+.hero .htop{grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:64px;margin-bottom:clamp(32px,3.4vw,48px)}
+.hero h1{font-weight:500;letter-spacing:-.024em;font-size:clamp(33px,3.4vw,48px);line-height:1.12;text-wrap:balance}
+.hero .lead{margin:0 0 8px;font-size:17px;line-height:1.6;max-width:400px;color:var(--tx);text-wrap:pretty}
+.hero .himg{height:clamp(300px,calc(100svh - 338px),500px)}
+.hero .himg img{object-position:50% 62%}
+@media(max-width:860px){.hero{padding:34px 0 48px}.hero .htop{grid-template-columns:minmax(0,1fr);gap:14px}.hero h1{font-size:31px}.hero .lead{max-width:none}.hero .himg{height:300px}}
