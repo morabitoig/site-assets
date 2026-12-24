@@ -1996,3 +1996,4 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .hero .himg{height:clamp(300px,calc(100svh - 338px),500px)}
 .hero .himg img{object-position:50% 62%}
 @media(max-width:860px){.hero{padding:34px 0 48px}.hero .htop{grid-template-columns:minmax(0,1fr);gap:14px}.hero h1{font-size:31px}.hero .lead{max-width:none}.hero .himg{height:300px}}
+.hero .brk::before,.hero .brk::after{display:none}
