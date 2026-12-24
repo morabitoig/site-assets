@@ -1976,3 +1976,12 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .ae-cta::before{opacity:.38}
 .ae-cta p{color:#3f474d;text-wrap:balance}
 @media(max-width:1000px){.ae-cta::before{background-size:max(calc(100% + 130px),480px) auto!important}}
+/* closing "Let's build." band: dark */
+.cta{background:var(--teal);border-top:0;color:rgba(255,255,255,.84)}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.84)}
+.cta .lnk{color:#fff}
+.cta .lnk:hover{color:#8fdcf5}
+.cta .rule3{background:linear-gradient(90deg,#a7a9ad 0 33%,var(--cy) 33% 66%,rgba(255,255,255,.18) 66%)}
+.cta p{text-wrap:pretty}
+.section-related{margin-bottom:0}
