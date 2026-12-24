@@ -1972,3 +1972,7 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 @media(max-width:900px){.arc .w-dyn-items{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.arc .w-dyn-item{grid-template-columns:minmax(0,1fr);gap:4px}}
 .crumbs>span[aria-hidden]+a{margin-left:.35em}
+/* article CTA: contours kept well behind the text */
+.ae-cta::before{opacity:.38}
+.ae-cta p{color:#3f474d;text-wrap:balance}
+@media(max-width:1000px){.ae-cta::before{background-size:max(calc(100% + 130px),480px) auto!important}}
