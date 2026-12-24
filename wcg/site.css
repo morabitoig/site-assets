@@ -2011,3 +2011,95 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .hero .lnk::before{content:"";position:absolute;inset:-17px 0}
 }
 }
+/* ===== quieter site (Dec 23) ===== */
+/* dash stays by the page title only */
+.tick{display:none}
+.ph .tick,.ph-plate .tick,.hx-ov .tick{display:block}
+/* lighter headings */
+.h2,.cta h2,.safety h2,.section-news .news_heading,.section-news .news_heading strong,.section-related .related_heading{font-weight:500;letter-spacing:-.022em}
+.h2{font-size:clamp(27px,2.9vw,38px);line-height:1.16}
+.scard h3{font-weight:500}
+/* smaller contact button */
+.hbtn{min-height:44px;padding:13px 20px;font-size:13px}
+.hdr.scrolled .hbtn{min-height:40px;padding-top:11px;padding-bottom:11px}
+/* section head buttons read as plain links */
+.shead .btn{background:none;border:0;color:var(--teal);padding:0;min-height:0}
+.shead .btn:hover{background:none;color:var(--cyd)}
+/* closing band */
+.cta{padding:clamp(48px,5.4vw,76px) 0}
+.cta h2{font-size:clamp(34px,3.6vw,50px);margin:0}
+.cta .rule3{display:none}
+.ctain{align-items:center}
+/* service cards: whole card is the link */
+.sgrid .scard:not(.hm-help) .lnk{display:none}
+.sgrid .scard:not(.hm-help) .sct{padding-bottom:26px}
+/* home help card lines up with the cards beside it */
+.hm-help::before{display:none}
+.hm-sgrid .hm-help .sct{padding:22px 24px 26px;justify-content:flex-start}
+.hm-sgrid .hm-help h3{font-size:21px;line-height:inherit;margin-bottom:8px}
+.hm-help .sct p{margin-bottom:22px}
+@media(min-width:861px){.hm-sgrid .hm-help .sct{padding-top:242px}}
+@media(max-width:860px){.hm-help{min-height:0}}
+/* home safety: plain, no badge */
+.safety{background:#fff;color:var(--tx);padding:52px 0;border-bottom:1px solid var(--line)}
+.sfin{display:flex;justify-content:space-between;align-items:center;gap:20px 64px;flex-wrap:wrap}
+.sfin>div{flex:1 1 460px;max-width:760px}
+.safety h2{color:var(--hd)}
+.safety p{color:var(--mu)}
+/* home news row on the page grid */
+.section-news .news_wrapper,.section-related .related_wrapper{max-width:1200px}
+.section-news .news_heading{font-size:clamp(27px,2.9vw,38px);line-height:1.16}
+.section-news .news_heading::before{display:none}
+/* careers table: headings over their columns */
+.jb{grid-template-columns:minmax(0,3fr) minmax(0,2fr) minmax(0,3fr) 210px}
+.jb>.lnk{justify-self:end}
+@media(max-width:860px){.jb{grid-template-columns:1fr}.jb>.lnk{justify-self:start}}
+/* article page: latest news, four in a row, no boxes */
+.section-related{background:#fff}
+.section-related .related_wrapper{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:32px 24px}
+.section-related .related_wrapper>div{grid-column:1/-1}
+.section-related .related_heading{font-size:clamp(26px,2.6vw,34px);margin:0}
+.section-related .w-dyn-items{grid-template-columns:repeat(4,minmax(0,1fr))}
+.section-related .related_card{border:0;background:none;padding:0}
+.section-related .related_card-media{aspect-ratio:4/3}
+.section-related .related_card-content{padding:18px 0 0}
+.section-related .related_card-bar{display:none}
+.section-related .related_card-date{font-size:13.5px;line-height:1.4;color:var(--mu);margin:0 0 8px}
+.section-related .related_card-title{line-height:1.36;text-wrap:pretty}
+@media(max-width:1000px) and (min-width:761px){.section-related .w-dyn-items{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+.section-related .related_wrapper{gap:20px}
+.section-related .w-dyn-items{grid-template-columns:minmax(0,1fr);gap:0}
+.section-related .related_card{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.section-related .related_card-media{flex:0 0 112px;aspect-ratio:1;height:112px}
+.section-related .related_card-content{padding:0}
+.section-related .related_card-title{font-size:16px}
+}
+/* market and service links now open their section on most pages */
+.w>.sv-mks:first-child{margin-top:0;padding-top:0;border-top:0}
+.section-news{padding-top:0}
+.hm-hl .sv-n{display:none}
+.hm-hl li{grid-template-columns:minmax(0,1fr)}
+.fnum{display:none}
+.h2,.section-news .news_heading,.section-related .related_heading{text-wrap:balance}
+.section-news,.section-news .news_heading,.section-news .news_heading strong,.section-news .news_title,.section-related .related_heading{font-family:Figtree,"Proxima Nova",Arial,sans-serif}
+.shead .btn{font-size:13px;font-weight:600;letter-spacing:.12em}
+@media(min-width:861px){
+.hm-sgrid{grid-auto-rows:1fr}
+.hm-sgrid .hm-help .sct{padding-bottom:18px}
+.hm-help .sct p{margin-bottom:12px}
+.hm-help .lnk{min-height:0;line-height:1.2}
+}
+@media(max-width:860px){.ctain{gap:18px}}
+@media(max-width:760px){
+.section-related .related_card{flex-direction:row}
+.section-related .related_card-content{flex:1;min-width:0}
+}
+/* every full-width row uses the page margin */
+.section-news,.section-related,.section-team,.section-teamdetail-hero>div,.team-body-section{padding-left:var(--gut);padding-right:var(--gut)}
+.section-team .team_wrapper,.team-body-section .page-padding{max-width:1200px}
+.team-body-section .page-padding>*{max-width:760px}
+.hm-help .sct p{margin-bottom:16px}
+.shead .btn::after{color:var(--cy)}
+/* two white rows of links in a row: single gap */
+.sec:not(.soft):has(>.w>.sv-mks:first-child)+.mk-oth:not(.soft){padding-top:0}
