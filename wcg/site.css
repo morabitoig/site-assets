@@ -2103,3 +2103,10 @@ footer .em-reveal .em-txt,.ftr .em-reveal .em-txt{color:inherit}
 .shead .btn::after{color:var(--cy)}
 /* two white rows of links in a row: single gap */
 .sec:not(.soft):has(>.w>.sv-mks:first-child)+.mk-oth:not(.soft){padding-top:0}
+/* home hero on upright phones and tablets: photo runs to the bottom of the screen */
+@media(max-width:860px) and (orientation:portrait){
+.hero{display:flex;flex-direction:column;min-height:calc(100vh - 33px);min-height:calc(100svh - 33px);padding-bottom:40px}
+.hero>.w{flex:1;display:flex;flex-direction:column;width:100%}
+.hero .himg{flex:1 0 300px;height:auto;position:relative}
+.hero .himg img{position:absolute;inset:0}
+}
