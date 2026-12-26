@@ -324,6 +324,9 @@
     .navbar_secondary .navbar_item:last-child {
       display: none;
     }
+    .navbar_component .navbar_secondary .navbar_item:nth-last-child(2) {
+      border-bottom: 0;
+    }
     .navbar_component .navbar_link,
     .navbar_component .navbar_link.is-large {
       min-height: 56px;

@@ -99,6 +99,26 @@
           }
         });
       });
+      /* Keyboard: Tab goes from the open item into its panel, and out of the panel to the next item */
+      nav.addEventListener('keydown', function (e) {
+        if (e.key !== 'Tab' || !current || mq.matches) return;
+        var t = nav.querySelector('[data-menu-target="' + current + '"]');
+        var links = nav.querySelectorAll('[data-menu="' + current + '"] a');
+        var on = document.activeElement;
+        if (!t || !links.length) return;
+        if (on === t && !e.shiftKey) {
+          e.preventDefault();
+          links[0].focus();
+        } else if (on === links[0] && e.shiftKey) {
+          e.preventDefault();
+          t.focus();
+        } else if (on === links[links.length - 1] && !e.shiftKey) {
+          e.preventDefault();
+          var bar = [].slice.call(nav.querySelectorAll('.navbar_link, [data-search-toggle]'));
+          closeMenus();
+          (bar[bar.indexOf(t) + 1] || t).focus();
+        }
+      });
       /* A link to a section of the page already open: close the menu so the section shows */
       nav.addEventListener('click', function (e) {
         var a = e.target.closest('[data-menu] a[href*="#"]');
@@ -158,6 +178,8 @@
       });
       document.addEventListener('keydown', function (e) {
         if (e.key !== 'Escape') return;
+        var from = current && nav.querySelector('[data-menu="' + current + '"]');
+        if (from && from.contains(document.activeElement)) nav.querySelector('[data-menu-target="' + current + '"]').focus();
         closeMenus();
         nav.classList.remove('is-search-open');
         if (nav.classList.contains('is-menu-open')) {
