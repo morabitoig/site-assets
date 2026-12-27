@@ -311,6 +311,7 @@ html:root:root body button.footer_legal-link{font-size:14px}
 @media(min-width:992px){html:root:root body .pay-band .pay-side{position:sticky;top:140px;align-self:start}}
 html:root:root body .pay-end p{margin:0 0 12px;max-width:540px}
 html:root:root body .pay-w p a{color:#13263F;text-decoration:underline;text-underline-offset:3px}
+@media(min-width:992px){html:root:root body .pay-top .sd-hdia{left:max(32px,calc(50% - 640px))!important}}
 /* Voucher */
 html:root:root body .vch{background:#fff;border:1px solid #D5D9E0;padding:36px 40px 40px}
 html:root:root body .vch-head{display:none}
