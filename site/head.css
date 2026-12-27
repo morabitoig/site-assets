@@ -355,9 +355,10 @@ html.vch-print body>.vch-sheet .vch-foot{margin-top:28px;padding-top:14px;border
 /* Footer on phone and tablet: Back to top beside the logo, then Pay here and the phone number side by side */
 .footer_component .footer_call,.footer_component .footer_top{display:none}
 @media(max-width:991px){
-.footer_component .footer_brand{flex-wrap:wrap;gap:28px 12px}
-.footer_component .footer_top{display:inline-flex;align-items:center;min-height:44px;margin-left:auto;font-size:14px;color:#fff;text-decoration:none}
+.footer_component .footer_brand{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 12px;align-items:center}
+.footer_component .footer_logo{justify-self:start}
+.footer_component .footer_top{display:inline-flex;align-items:center;justify-self:end;min-height:44px;font-size:14px;color:#fff;text-decoration:none}
 .footer_component .footer_top:focus-visible{outline:2px solid #C4A777;outline-offset:3px}
-.footer_component .footer_pay,.footer_component .footer_call{display:inline-flex;order:2;flex:1 1 calc(50% - 6px);min-height:48px;padding:0 8px;font-size:15px}
+.footer_component .footer_pay,.footer_component .footer_call{display:inline-flex;min-height:48px;padding:0 8px;font-size:15px}
 .footer_component .footer_legal-item.is-top{display:none}
 }
