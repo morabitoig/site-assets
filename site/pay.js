@@ -1,22 +1,30 @@
-/* Payment page: the online button shows "Coming soon" until it has a real link, and the voucher prints on its own page */
+/* Payment page: the online button opens a popup until it has a real link, and the voucher prints on its own page */
 (function () {
   var d = document;
   function ready() {
     /* The shared header band ends below the element with this class */
     var lead = d.querySelector('.pay-lead');
     if (lead) lead.classList.add('ld-meta');
+    /* Until the button has a real web address, it opens the popup */
+    var pop = d.querySelector('dialog.pay-pop');
     [].forEach.call(d.querySelectorAll('[data-pay-online]'), function (a) {
-      var h = (a.getAttribute('href') || '').trim();
-      if (!h || h === '#') {
-        var s = d.createElement('span');
-        s.className = a.className + ' is-soon';
-        s.textContent = 'Coming soon';
-        a.parentNode.replaceChild(s, a);
-      } else {
+      if (/^https?:/.test((a.getAttribute('href') || '').trim())) {
         a.target = '_blank';
         a.rel = 'noopener';
         if (!/new tab/.test(a.getAttribute('aria-label') || '')) a.setAttribute('aria-label', a.textContent.trim() + ', opens in a new tab');
+        return;
       }
+      if (!pop || !pop.showModal) return;
+      var b = d.createElement('button');
+      b.type = 'button';
+      b.className = a.className;
+      b.textContent = a.textContent;
+      b.setAttribute('aria-haspopup', 'dialog');
+      b.addEventListener('click', function () { pop.showModal(); });
+      a.parentNode.replaceChild(b, a);
+    });
+    if (pop) pop.addEventListener('click', function (e) {
+      if (e.target === pop || e.target.closest('[data-pop-close]')) pop.close();
     });
     var f = d.querySelector('form.vch');
     if (!f) return;

@@ -281,8 +281,9 @@ button.footer_legal-link{padding:0;background-color:transparent;border:0;font:in
 .navbar_component .navbar_actions{gap:20px}
 .navbar_component.is-transparent:not(.is-panel-open):not(.is-menu-open):not(.is-search-open) .mm-pay{color:#fff}
 .navbar_component.is-transparent:not(.is-panel-open):not(.is-menu-open):not(.is-search-open) .mm-pay:hover{background:#fff;border-color:#fff;color:#13263F}
-@media(min-width:992px) and (max-width:1199px){.navbar_component .navbar_secondary .navbar_item:nth-last-child(2){display:none}.mm-pay{padding:0 12px}}
-@media(max-width:991px){.mm-pay{height:44px;padding:0 14px}.navbar_component .navbar_actions{gap:12px}}
+@media(min-width:992px) and (max-width:1199px){.navbar_component .navbar_secondary .navbar_item:nth-last-child(3){display:none}.mm-pay{padding:0 12px}}
+@media(min-width:992px){.navbar_component .navbar_item.mm-pay-item{display:none}}
+@media(max-width:991px){.navbar_component .mm-pay{display:none}}
 /* Payment page */
 html:root:root body .pay-w{max-width:1344px;margin:0 auto;padding:0 32px;color:#333A45}
 html:root:root body .pay-hero{padding-top:40px;padding-bottom:112px}
@@ -304,7 +305,7 @@ html:root:root body .pay-w .pay-btn:focus-visible{outline:2px solid #13263F;outl
 html:root:root body .pay-w .pay-btn.is-soon{background:#E9EBEF;border-color:#D5D9E0;color:#4A5260;cursor:default}
 html:root:root body .pay-band{padding:96px 0;margin-top:96px;background:#F4F5F7}
 html:root:root body .pay-band .pay-w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px 72px}
-html:root:root body .pay-end{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 112px;padding-top:96px;padding-bottom:0}
+html:root:root body .pay-end{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px 112px;padding-top:96px;padding-bottom:0}
 html:root:root body .pay-end p:last-child{margin-bottom:0}
 html:root:root body .pay-w a[href^="tel:"],html:root:root body .pay-w .nb{white-space:nowrap}
 html:root:root body button.footer_legal-link{font-size:14px}
@@ -312,6 +313,14 @@ html:root:root body button.footer_legal-link{font-size:14px}
 html:root:root body .pay-end p{margin:0 0 12px;max-width:540px}
 html:root:root body .pay-w p a{color:#13263F;text-decoration:underline;text-underline-offset:3px}
 @media(min-width:992px){html:root:root body .pay-top .sd-hdia{left:max(32px,calc(50% - 640px))!important}}
+/* Online payment popup */
+html:root:root body .pay-pop{width:min(520px,calc(100vw - 32px));max-width:none;margin:auto;padding:40px;background:#fff;border:0;border-top:3px solid #C4A777;color:#333A45}
+html:root:root body .pay-pop::backdrop{background:rgba(11,22,40,.62)}
+html:root:root body .pay-pop h2{margin:0 0 24px;font-size:30px}
+html:root:root body .pay-pop p{margin:0 0 14px}
+html:root:root body .pay-pop div{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+html:root:root body .pay-pop .pay-btn{margin:0}
+@media(max-width:991px){html:root:root body .pay-pop{padding:32px 20px}html:root:root body .pay-pop h2{font-size:26px}html:root:root body .pay-pop .pay-btn{flex:1 1 200px}}
 /* Voucher */
 html:root:root body .vch{background:#fff;border:1px solid #D5D9E0;padding:36px 40px 40px}
 html:root:root body .vch-head{display:none}
