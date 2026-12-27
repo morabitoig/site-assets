@@ -285,13 +285,13 @@ button.footer_legal-link{padding:0;background-color:transparent;border:0;font:in
 @media(max-width:991px){.mm-pay{height:44px;padding:0 14px}.navbar_component .navbar_actions{gap:12px}}
 /* Payment page */
 html:root:root body .pay-w{max-width:1344px;margin:0 auto;padding:0 32px;color:#333A45}
-html:root:root body .pay-hero{padding-top:40px;padding-bottom:56px}
-html:root:root body .pay-hero h1{margin:20px 0 0;font-family:Calluna,Georgia,serif;font-size:72px;font-weight:300;line-height:1.05;color:#13263F}
-html:root:root body .pay-hero .pay-lead{max-width:640px;margin:20px 0 0;font-size:20px;line-height:1.5}
+html:root:root body .pay-hero{padding-top:40px;padding-bottom:112px}
+html:root:root body .pay-hero h1{margin:44px 0 0;font-family:Calluna,Georgia,serif;font-size:72px;font-weight:300;line-height:1.05;color:#13263F}
+html:root:root body .pay-hero .pay-lead{max-width:640px;margin:36px 0 0;font-size:20px;line-height:1.5}
 html:root:root body .pay-ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid #D5D9E0;border-bottom:1px solid #D5D9E0}
 html:root:root body .pay-way{display:flex;flex-direction:column;align-items:flex-start;padding:44px 56px 48px 0}
 html:root:root body .pay-way+.pay-way{padding:44px 0 48px 56px;border-left:1px solid #D5D9E0}
-html:root:root body .pay-w h2{margin:0 0 14px;font-family:Calluna,Georgia,serif;font-size:32px;font-weight:300;line-height:1.2;color:#13263F}
+html:root:root body .pay-w h2{margin:0 0 24px;font-family:Calluna,Georgia,serif;font-size:32px;font-weight:300;line-height:1.2;color:#13263F}
 html:root:root body .pay-w p,html:root:root body .pay-w li{font-size:17px;line-height:1.55}
 html:root:root body .pay-way p{margin:0 0 14px;max-width:520px}
 html:root:root body .pay-way ol{margin:0 0 14px;padding:0 0 0 20px;list-style:decimal}
@@ -304,7 +304,11 @@ html:root:root body .pay-w .pay-btn:focus-visible{outline:2px solid #13263F;outl
 html:root:root body .pay-w .pay-btn.is-soon{background:#E9EBEF;border-color:#D5D9E0;color:#4A5260;cursor:default}
 html:root:root body .pay-band{padding:96px 0;margin-top:96px;background:#F4F5F7}
 html:root:root body .pay-band .pay-w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px 72px}
-html:root:root body .pay-end{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 112px;padding-top:96px;padding-bottom:120px}
+html:root:root body .pay-end{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 112px;padding-top:96px;padding-bottom:0}
+html:root:root body .pay-end p:last-child{margin-bottom:0}
+html:root:root body .pay-w a[href^="tel:"],html:root:root body .pay-w .nb{white-space:nowrap}
+html:root:root body button.footer_legal-link{font-size:14px}
+@media(min-width:992px){html:root:root body .pay-band .pay-side{position:sticky;top:140px;align-self:start}}
 html:root:root body .pay-end p{margin:0 0 12px;max-width:540px}
 html:root:root body .pay-w p a{color:#13263F;text-decoration:underline;text-underline-offset:3px}
 /* Voucher */
@@ -323,11 +327,11 @@ html:root:root body .vch-opts input{width:20px;height:20px;margin:0;accent-color
 html:root:root body .vch-act{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 html:root:root body .vch-act .pay-btn{margin:0}
 html:root:root body .vch-foot{margin:18px 0 0;font-size:15px!important}
-@media(max-width:991px){html:root:root body .pay-w{padding:0 16px}html:root:root body .pay-hero{padding-top:28px;padding-bottom:36px}html:root:root body .pay-hero h1{font-size:44px}html:root:root body .pay-hero .pay-lead{font-size:18px}html:root:root body .pay-ways,html:root:root body .pay-band .pay-w,html:root:root body .pay-end{grid-template-columns:minmax(0,1fr)}html:root:root body .pay-way,html:root:root body .pay-way+.pay-way{padding:32px 0 36px;border-left:0}html:root:root body .pay-way+.pay-way{border-top:1px solid #D5D9E0}html:root:root body .pay-w h2{font-size:28px}html:root:root body .pay-band{padding:64px 0;margin-top:56px}html:root:root body .pay-end{gap:40px;padding-top:56px;padding-bottom:72px}html:root:root body .vch{padding:24px 18px 28px}html:root:root body .vch-f,html:root:root body .vch-f.w4,html:root:root body .vch-f.w2{grid-column:span 6}html:root:root body .vch-act .pay-btn{flex:1 1 220px}}
+@media(max-width:991px){html:root:root body .pay-w{padding:0 16px}html:root:root body .pay-hero{padding-top:28px;padding-bottom:84px}html:root:root body .pay-hero h1{font-size:44px;margin-top:36px}html:root:root body .pay-hero .pay-lead{font-size:18px;margin-top:28px}html:root:root body .pay-ways,html:root:root body .pay-band .pay-w,html:root:root body .pay-end{grid-template-columns:minmax(0,1fr)}html:root:root body .pay-way,html:root:root body .pay-way+.pay-way{padding:32px 0 36px;border-left:0}html:root:root body .pay-way+.pay-way{border-top:1px solid #D5D9E0}html:root:root body .pay-w h2{font-size:28px}html:root:root body .pay-band{padding:64px 0;margin-top:56px}html:root:root body .pay-end{gap:48px;padding-top:56px;padding-bottom:0}html:root:root body .vch{padding:24px 18px 28px}html:root:root body .vch-f,html:root:root body .vch-f.w4,html:root:root body .vch-f.w2{grid-column:span 6}html:root:root body .vch-act .pay-btn{flex:1 1 220px}}
 /* Printed voucher: one page, voucher only */
 @media print{
 html.vch-print body>*{display:none!important}
-html.vch-print body>.vch-sheet{display:block!important;position:static!important;color:#000}
+html.vch-print body>.vch-sheet{display:block!important;position:static!important;padding:.7in .7in 0;color:#000}
 html.vch-print body>.vch-sheet .vch{border:0;padding:0}
 html.vch-print body>.vch-sheet .vch-head{display:flex;justify-content:space-between;align-items:flex-end;margin:0 0 22px;padding:0 0 14px;border-bottom:2px solid #13263F}
 html.vch-print body>.vch-sheet .vch-head b{font:300 26pt/1 Calluna,Georgia,serif;color:#13263F}
@@ -337,6 +341,5 @@ html.vch-print body>.vch-sheet .vch-f.w4{grid-column:span 4}html.vch-print body>
 html.vch-print body>.vch-sheet .vch label,html.vch-print body>.vch-sheet .vch legend{font-size:10pt}
 html.vch-print body>.vch-sheet .vch input[type=text]{height:30px;padding:0 2px;border:0;border-bottom:1px solid #000;font-size:12pt;color:#000}
 html.vch-print body>.vch-sheet .vch-foot{margin-top:28px;padding-top:14px;border-top:1px solid #999;font-size:10.5pt!important;line-height:1.5}
-@page{margin:.75in}
 }
 .vch-sheet{display:none}

@@ -2,6 +2,9 @@
 (function () {
   var d = document;
   function ready() {
+    /* The shared header band ends below the element with this class */
+    var lead = d.querySelector('.pay-lead');
+    if (lead) lead.classList.add('ld-meta');
     [].forEach.call(d.querySelectorAll('[data-pay-online]'), function (a) {
       var h = (a.getAttribute('href') || '').trim();
       if (!h || h === '#') {
