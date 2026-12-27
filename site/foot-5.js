@@ -27,6 +27,10 @@
       e.style.setProperty('line-height', '1.15');
       e.style.setProperty('letter-spacing', '-.01em');
     });
+    /* About us: section headings match, card headings stay smaller */
+    [['.ab-how_title', 32, 32], ['.ab-card_title', 26, 23]].forEach(function (x) {
+      all(x[0]).forEach(function (e) { e.style.setProperty('font-size', (innerWidth < 992 ? x[2] : x[1]) + 'px', 'important'); e.style.setProperty('line-height', '1.2'); });
+    });
     all('.ld-table').forEach(function (e, i) {
       if (e.scrollWidth <= e.clientWidth + 1) return;
       e.setAttribute('tabindex', '0');
