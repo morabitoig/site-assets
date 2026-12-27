@@ -14,9 +14,26 @@
     all('[role="tablist"] > li').forEach(function (li) { li.setAttribute('role', 'presentation'); li.removeAttribute('tabindex'); });
     all('.swiper-wrapper[role="list"], [id^="swiper-wrapper"][role="list"]').forEach(function (e) { e.removeAttribute('role'); });
     all('div.breadcrumb_component[aria-label]').forEach(function (e) { e.setAttribute('role', 'navigation'); });
-    all('[style*="letter-spacing"]').forEach(function (e) {
-      if (e.style.getPropertyPriority('letter-spacing')) e.style.setProperty('letter-spacing', e.style.letterSpacing);
+    /* Readers who set their own text spacing must be able to override ours */
+    all('[style*="letter-spacing"],[style*="line-height"]').forEach(function (e) {
+      ['letter-spacing', 'line-height'].forEach(function (k) {
+        if (!e.style.getPropertyPriority(k)) return;
+        e.style.setProperty(k, e.style.getPropertyValue(k));
+      });
     });
+    /* One heading size inside the notices */
+    all('.ld-doc h2').forEach(function (e) {
+      e.style.setProperty('font-size', innerWidth < 768 ? '26px' : '32px', 'important');
+      e.style.setProperty('line-height', '1.15');
+      e.style.setProperty('letter-spacing', '-.01em');
+    });
+    all('.ld-table').forEach(function (e, i) {
+      if (e.scrollWidth <= e.clientWidth + 1) return;
+      e.setAttribute('tabindex', '0');
+      e.setAttribute('role', 'region');
+      e.setAttribute('aria-label', 'Table ' + (i + 1) + ', scrolls sideways');
+    });
+    if (/^\/(accessibility|privacy|cookies|legal)(\/|$)/.test(location.pathname)) all('.mig-endcta').forEach(function (e) { e.remove(); });
     all('main *, .page-main *').forEach(function (e) {
       if (!e.firstChild || e.closest('svg')) return;
       if (![].some.call(e.childNodes, function (n) { return n.nodeType === 3 && n.data.trim(); })) return;
