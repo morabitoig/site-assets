@@ -274,15 +274,20 @@ html:root:root body #mig-cc .cc-now{color:#C4A777}
 #mig-cc button:hover{background:#fff;color:#0B1628}
 #mig-cc button:focus-visible,#mig-cc a:focus-visible{outline:2px solid #C4A777;outline-offset:3px}
 button.footer_legal-link{padding:0;background-color:transparent;border:0;font:inherit;color:inherit;cursor:pointer;text-align:left}
-/* Pay here button in the top bar */
+/* Contact us button in the top bar */
 .mm-pay{display:inline-flex;align-items:center;justify-content:center;height:36px;padding:0 16px;border:1px solid currentColor;color:#13263F;font-size:12px;font-weight:600;letter-spacing:.04em;line-height:1;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:background-color .2s,color .2s}
 .mm-pay:hover{background:#13263F;border-color:#13263F;color:#fff}
 .mm-pay:focus-visible{outline:2px solid #13263F;outline-offset:3px}
 .navbar_component .navbar_actions{gap:20px}
 .navbar_component.is-transparent:not(.is-panel-open):not(.is-menu-open):not(.is-search-open) .mm-pay{color:#fff}
 .navbar_component.is-transparent:not(.is-panel-open):not(.is-menu-open):not(.is-search-open) .mm-pay:hover{background:#fff;border-color:#fff;color:#13263F}
-@media(min-width:992px) and (max-width:1199px){.navbar_component .navbar_secondary .navbar_item:nth-last-child(3){display:none}.mm-pay{padding:0 12px}}
-@media(min-width:992px){.navbar_component .navbar_item.mm-pay-item{display:none}}
+@media(min-width:992px){.navbar_component .navbar_secondary .navbar_item:last-child{display:none}}
+/* Pay here in the footer, beside or under the logo */
+.footer_component .footer_brand{display:flex;flex-direction:column;align-items:flex-start;gap:28px}
+.footer_component .footer_pay{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 18px;border:1px solid rgba(255,255,255,.7);color:#fff;font-size:14px;font-weight:600;line-height:1.2;text-decoration:none;white-space:nowrap;transition:background-color .2s,color .2s}
+.footer_component .footer_pay:hover{background:#fff;color:#0B1628}
+.footer_component .footer_pay:focus-visible{outline:2px solid #C4A777;outline-offset:3px}
+@media(max-width:1199px){.footer_component .footer_brand{flex-direction:row;align-items:center;justify-content:space-between}.footer_component .footer_pay{min-height:44px}}
 @media(max-width:991px){.navbar_component .mm-pay{display:none}}
 /* Payment page */
 html:root:root body .pay-w{max-width:1344px;margin:0 auto;padding:0 32px;color:#333A45}
