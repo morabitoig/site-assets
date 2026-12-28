@@ -368,3 +368,15 @@ html:root:root body .pay-way{padding-top:0;padding-bottom:0}
 html:root:root body .pay-way+.pay-way{padding-top:0;padding-bottom:0}
 @media(max-width:991px){html:root:root body .pay-ways{padding-top:20px}html:root:root body .pay-way+.pay-way{border-left:0;border-top:1px solid #D5D9E0;margin-top:40px;padding:40px 0 0}}
 html:root:root body .pay-way>:nth-last-child(2){margin-bottom:28px}
+/* Contact page: phone number first */
+html:root:root body .ct-call{padding-bottom:96px}
+html:root:root body .ct-call_eyebrow{margin:0 0 14px;font-family:Karla,sans-serif;font-size:13px;font-weight:600;line-height:1.3;letter-spacing:.12em;text-transform:uppercase;color:#836534}
+html:root:root body .ct-call_number{display:inline-block;font-family:Calluna,Georgia,serif;font-size:64px;font-weight:300;line-height:1.05;font-variant-numeric:lining-nums;white-space:nowrap;color:#13263F;text-decoration:none;border:0;transition:color .2s}
+html:root:root body .ct-call_number:hover{color:#836534}
+html:root:root body .ct-call_number:focus-visible{outline:2px solid #13263F;outline-offset:6px}
+html:root:root body .ct-call_text{max-width:560px;margin:24px 0 0;font-size:18px;line-height:1.55;color:#333A45}
+html:root:root body .ct-call+.ut-contact_section .ut-contact_intro{display:none}
+html:root:root body .ct-call+.ut-contact_section .contact_layout{margin-top:0;padding-top:0}
+@media(max-width:991px){html:root:root body .ct-call{padding-bottom:84px}html:root:root body .ct-call_number{font-size:44px}html:root:root body .ct-call_text{font-size:17px}}
+/* Audience pages: checklist rows left blank in the CMS do not show */
+html:root:root body .gov-row:empty,html:root:root body .gov-row.w-dyn-bind-empty{display:none}
